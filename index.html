@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>404 - Funds not Found</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="desktop" aria-label="404 Funds not Found desktop">
+      <img class="dog" src="assets/dog.png" alt="404 dog" />
+
+      <nav class="topbar" aria-label="project links">
+        <button class="pixel-button contract-button" data-copy="CA_COMING_SOON">
+          <span class="button-label">contract</span>
+          <span class="button-value">CA_COMING_SOON</span>
+        </button>
+        <a class="pixel-button x-button" href="https://x.com/Funds_Not_Found" target="_blank" rel="noreferrer">
+          <span class="x-mark">X</span>
+          <span>official account</span>
+        </a>
+      </nav>
+
+      <section class="headline" aria-label="404 Funds not Found">
+        <p class="protocol">404</p>
+        <h1>Funds not Found</h1>
+        <p class="subline">try refreshing your wallet</p>
+      </section>
+
+      <div class="taskbar" aria-hidden="true">
+        <button class="start-button">
+          <span class="start-orb"></span>
+          start
+        </button>
+        <div class="task">404_funds.exe</div>
+        <div class="tray">
+          <span>EN</span>
+          <span id="clock">13:37</span>
+        </div>
+      </div>
+    </main>
+
+    <template id="error-template">
+      <article class="xp-error" role="alert">
+        <div class="xp-title">
+          <span>404_funds.exe</span>
+          <button aria-label="close">×</button>
+        </div>
+        <div class="xp-body">
+          <div class="xp-icon">!</div>
+          <div>
+            <strong>404 - Funds not Found</strong>
+            <p>The wallet you are looking for may have been moved, jeeted, or is temporarily unavailable.</p>
+          </div>
+        </div>
+        <div class="xp-actions">
+          <button>OK</button>
+          <button>Retry</button>
+        </div>
+      </article>
+    </template>
+
+    <script src="script.js"></script>
+  </body>
+</html>
